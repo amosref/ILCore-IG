@@ -188,7 +188,6 @@ Alias: $moh-tofes17-issue-code =        http://fhir.health.gov.il/cs/moh-tofes17
 Alias: $patient-mode-of-arrival-moh =   http://fhir.health.gov.il/cs/patient-mode-of-arrival-moh
 Alias: $patient-visitor-type-moh =      http://fhir.health.gov.il/cs/patient-visitor-type-moh
 Alias: $info-buckets =                  http://fhir.health.gov.il/cs/il-hdp-information-buckets
-Alias: $strong-identifier =             http://fhir.health.gov.il/cs/il-hdp-strong-identifier
 Alias: $pp-enc-uri =                    http://fhir.health.gov.il/cs/passport-enc-uri
 Alias: $il-core-location-physical-type = http://fhir.health.gov.il/cs/il-core-location-physical-type
 
